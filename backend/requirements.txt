@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-cloud-storage
+google-cloud-bigquery
+google-genai
+httpx
+python-dotenv
+pandas
+numpy
